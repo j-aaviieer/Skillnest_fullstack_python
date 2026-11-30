@@ -83,3 +83,19 @@ print(frozen)
 listaSeries = ["One Piece", "Given", "Slam Dunk", "Chavo del 8",
                 "The Bigbang Theory", "Happy tree Friends",
                 "Soy luna", "The Simpsons"]
+#list.append(valor): añade un valor al final de la lista.
+listaSeries.append("Black Clover")
+#list.pop(indice): elimina un valor en la posicion dada
+serieEliminada = listaSeries.pop(3)
+ultimaSerie = listaSeries.pop()
+print(serieEliminada)
+print(listaSeries)
+#list.index(valor): devuelve el indice del valor dado si existe en la lista y genera un error
+listaSeries.index("The Simpsons")
+print("El indice de The Simpsons es: ", listaSeries.index("The Simpsons"))
+#list.reverse(): invierte el orden de los elementos en su lugar
+listaSeries.reverse()
+print(listaSeries)
+#list.sort(): ordena los elementos de menor a mayor, o alfabeticamente para cadenas
+listaSeries.sort()
+print(listaSeries)
